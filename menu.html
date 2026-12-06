@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú & Carta Gastronómica — Dos Lugares Bogotá</title>
+  <meta name="description" content="Explora la carta de Dos Lugares en Chapinero, Bogotá. Ceviches del Pacífico, lomo saltado al wok, tacos de carnitas y pastor, anticuchos a las brasas y coctelería de autor." />
+  <link rel="canonical" href="https://doslugares-website.netlify.app/menu" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <div class="grain-overlay"></div>
+
+  <!-- NAVIGATION -->
+  <header class="main-header" id="mainHeader">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo" aria-label="Dos Lugares Inicio">
+        <span class="brand-name">Dos <span>Lugares</span></span>
+        <span class="brand-tagline">Perú · México · Bogotá</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Inicio</a></li>
+          <li><a href="/historia.html" class="nav-link">Historia</a></li>
+          <li><a href="/menu.html" class="nav-link active">Menú</a></li>
+          <li><a href="/galeria.html" class="nav-link">Galería</a></li>
+          <li><a href="/resenas.html" class="nav-link">Reseñas</a></li>
+          <li><a href="/contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="/reservas.html" class="btn btn-primary btn-sm">Reservar Mesa</a>
+        </div>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="mobile-nav-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-menu">
+      <li><a href="/" class="mobile-nav-link">Inicio</a></li>
+      <li><a href="/historia.html" class="mobile-nav-link">Historia</a></li>
+      <li><a href="/menu.html" class="mobile-nav-link active">Menú</a></li>
+      <li><a href="/galeria.html" class="mobile-nav-link">Galería</a></li>
+      <li><a href="/resenas.html" class="mobile-nav-link">Reseñas</a></li>
+      <li><a href="/contacto.html" class="mobile-nav-link">Contacto</a></li>
+      <li><a href="/reservas.html" class="mobile-nav-link text-terracotta">Reservas</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <p class="mobile-nav-contact">Cl. 66 #4A-19, Chapinero · Bogotá<br/>+57 318 057 4078</p>
+      <a href="https://wa.me/573180574078?text=Hola!%20Quiero%20hacer%20una%20reserva%20en%20Dos%20Lugares" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+        Reservar por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <img src="/assets/images/lomo-saltado.jpg" alt="Carta Dos Lugares" class="page-hero-bg" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-fade-up">
+        <nav class="breadcrumbs" aria-label="Miga de pan">
+          <a href="/">Inicio</a>
+          <span>/</span>
+          <span>Menú</span>
+        </nav>
+        <span class="section-pretitle">Carta Gastronómica</span>
+        <h1 style="color: var(--warm-cream);">Sabores que <em>enamoran</em></h1>
+        <p class="section-subtitle" style="color: var(--text-light-body); margin-left: auto; margin-right: auto;">
+          Ingredientes genuinos, técnicas tradicionales e innovaciones audaces que unen lo mejor de Perú y México en tu paladar.
+        </p>
+      </div>
+    </section>
+
+    <!-- STICKY FILTER BAR -->
+    <div class="menu-nav-sticky">
+      <div class="container">
+        <div class="menu-filters">
+          <button class="filter-btn menu-filter-btn active" data-target="all">Todos los Platos</button>
+          <button class="filter-btn menu-filter-btn" data-target="entradas">🥢 Barbacoas y Ajíes</button>
+          <button class="filter-btn menu-filter-btn" data-target="fuegos">🔥 Fuegos & Fuertes</button>
+          <button class="filter-btn menu-filter-btn" data-target="pacifico">🌊 Pacífico & Ceviches</button>
+          <button class="filter-btn menu-filter-btn" data-target="tacos">🌮 Tacos & Street Food</button>
+          <button class="filter-btn menu-filter-btn" data-target="postres">🍮 Postres</button>
+          <button class="filter-btn menu-filter-btn" data-target="cocteles">🍹 Cócteles & Bebidas</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN MENU CONTENT -->
+    <div class="container" style="padding-bottom: 100px;">
+
+      <!-- 1. BARBACOAS Y AJÍES / ENTRADAS -->
+      <section class="menu-category-section" id="entradas">
+        <div class="category-banner reveal-fade-up">
+          <div>
+            <span class="section-pretitle no-after">Para Comenzar</span>
+            <h2 class="category-title">🥢 Barbacoas y Ajíes</h2>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Entradas para compartir al centro de la mesa</p>
+        </div>
+
+        <div class="menu-items-list">
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Anticucho de Lomo</span>
+              </div>
+              <p class="item-desc">Brochetas de lomo tierno en salsa anticuchera a las brasas de carbón, papas criollas doradas y choclo anticuchero.</p>
+            </div>
+            <div class="item-price">$62.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Pulpo al Achiote</span>
+              </div>
+              <p class="item-desc">Pulpo y camarones a la parrilla barnizados con achiote yodado, cítricos, especias mexicanas, papines y chimichurri andino.</p>
+            </div>
+            <div class="item-price">$78.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Jalea Marina</span>
+              </div>
+              <p class="item-desc">Pesca blanca y calamares crocantes, ensalada criolla de cebolla y ají limo, mayo de rocoto, bastones de yuca, camote y canchita peruana.</p>
+            </div>
+            <div class="item-price">$65.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Kiinti</span>
+              </div>
+              <p class="item-desc">Medallón de lomo 250gr a las brasas, marinada de anticucho, langostinos sellados, salsa de chipotle y crema ahumada.</p>
+            </div>
+            <div class="item-price">$79.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Bife de Vacío</span>
+              </div>
+              <p class="item-desc">Corte vacuno asado con chimichurri fusión México-Perú, yucas crocantes al ajo y auténtica salsa huancaína artesanal.</p>
+            </div>
+            <div class="item-price">$110.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Wantanes</span>
+              </div>
+              <p class="item-desc">Crujientes wantanes rellenos de pollo campesino y cerdo, notas aromáticas chiferas y reducción de salsa agridulce casera.</p>
+            </div>
+            <div class="item-price">$24.000</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. FUEGOS / PLATOS FUERTES -->
+      <section class="menu-category-section" id="fuegos">
+        <div class="category-banner reveal-fade-up">
+          <div>
+            <span class="section-pretitle no-after">Especialidades al Wok & Carbón</span>
+            <h2 class="category-title">🔥 Fuegos & Platos Fuertes</h2>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Cocciones al wok Chifa, brasas y ollas criollas</p>
+        </div>
+
+        <div class="menu-items-list">
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Lomo Saltado Tradicional</span>
+                <span class="item-star">⭐</span>
+              </div>
+              <p class="item-desc">Tiernos cubos de lomo fino salteados a fuego vivo en wok con cebolla morada crujiente, tomate, salsa de soja, cilantro y fondo criollo. Acompañado de papas doradas y arroz blanco.</p>
+            </div>
+            <div class="item-price">$65.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Ají de Gallina</span>
+              </div>
+              <p class="item-desc">Suave pechuga deshilachada en crema de ají amarillo peruano, nueces, leche evaporada, servida sobre arroz blanco, papa criolla, huevo cocido y aceituna botija.</p>
+            </div>
+            <div class="item-price">$58.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tacu Tacu de Lomo</span>
+              </div>
+              <p class="item-desc">Fusión criolla por excelencia: clásica torta de frijol canario y arroz sellada a la sartén, coronada con lomo saltado jugoso y huevo de campo frito.</p>
+            </div>
+            <div class="item-price">$64.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Arroz de Mariscos</span>
+              </div>
+              <p class="item-desc">Arroz caldoso perfumado con ají amarillo y fumet concentrado de mariscos, cargado de calamares tiernos, mejillones del Pacífico, camarones y pulpo a la brasa.</p>
+            </div>
+            <div class="item-price">$76.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Pescado a la Talla</span>
+              </div>
+              <p class="item-desc">Filete de pescado fresco marinado en adobo costeño de chili tatemado, ajo asado y especias, sellado a la plancha sobre puré sedoso de papas.</p>
+            </div>
+            <div class="item-price">$72.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Salmón del Pacífico</span>
+              </div>
+              <p class="item-desc">Lomo de salmón a la brasa sobre un cremoso curry de leche de coco y ají amarillo, vegetales de estación salteados y arroz perfumado.</p>
+            </div>
+            <div class="item-price">$74.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up" style="grid-column: span 2;">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Angus Raymi</span>
+                <span class="item-star">⭐ PLATO REY</span>
+              </div>
+              <p class="item-desc">400 gramos de corte Black Angus certificado a la parrilla en punto perfecto, servido con tortillas artesanales de maíz, guacamole rústico, pico de gallo fresco y arroz rojo estilo mexicano.</p>
+            </div>
+            <div class="item-price">$152.000</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PACÍFICO & CEVICHERÍA -->
+      <section class="menu-category-section" id="pacifico">
+        <div class="category-banner reveal-fade-up">
+          <div>
+            <span class="section-pretitle no-after">Frescura & Acidez Marina</span>
+            <h2 class="category-title">🌊 Nuestro Pacífico & Cevichería</h2>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">El arte de la leche de tigre y el aguachile</p>
+        </div>
+
+        <div class="menu-items-list">
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tiradito kon Pasión</span>
+                <span class="item-star">⭐ FAVORITO</span>
+              </div>
+              <p class="item-desc">El más aclamado: láminas delicadas de salmón fresco en una emulsión cremosa de maracuyá y ají amarillo, coronadas con cubos de camote glaseado y canchita.</p>
+            </div>
+            <div class="item-price">$46.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Aguachile Clásico</span>
+              </div>
+              <p class="item-desc">Camarones frescos marinados en jugo de limón recién exprimido, emulsión de cilantro y ají limo, rodajas de pepino, cebolla morada y tostadas crocantes.</p>
+            </div>
+            <div class="item-price">$42.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tiradito AAA</span>
+              </div>
+              <p class="item-desc">Delgados cortes estilo sashimi de pesca blanca del día en potente leche de tigre al ají amarillo ahumado en brasas.</p>
+            </div>
+            <div class="item-price">$48.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Ceviche de Bote</span>
+              </div>
+              <p class="item-desc">Ultra fresco y purista: pesca del día curada al instante con 5 ingredientes elementales: limón sutil, ají limo, cebolla morada, sal marina y canchita peruana.</p>
+            </div>
+            <div class="item-price">$42.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Doslugares Tiradito</span>
+              </div>
+              <p class="item-desc">Nuestra creación estelar: pulpo parrillado y pesca blanca en leche de tigre al ají amarillo con chicharrón crocante de calamar.</p>
+            </div>
+            <div class="item-price">$59.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tostadas de Atún (x2)</span>
+              </div>
+              <p class="item-desc">Tostada frita de maíz con cubos de atún rojo fresco aguachilado, abanico de aguacate hass y emulsión cremosa de mayonesa de chipotle.</p>
+            </div>
+            <div class="item-price">$39.000</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TACOS & STREET FOOD -->
+      <section class="menu-category-section" id="tacos">
+        <div class="category-banner reveal-fade-up">
+          <div>
+            <span class="section-pretitle no-after">Maíz, Manos & Fuego</span>
+            <h2 class="category-title">🌮 Tacos & Street Food</h2>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Servidos en porciones de dos con tortillas frescas</p>
+        </div>
+
+        <div class="menu-items-list">
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tacos al Pastor (x2)</span>
+                <span class="item-star">⭐</span>
+              </div>
+              <p class="item-desc">El ícono callejero elevado: carne tierna marinada en achiote yodado y especias mexicanas, piña asada al carbón, cilantro fresco y cebolla picada.</p>
+            </div>
+            <div class="item-price">$28.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Carnitas Tacos (x2)</span>
+              </div>
+              <p class="item-desc">Pork belly confitado a fuego lento en reducción de cítricos y hierbas aromáticas, piel crocante y carne sumamente jugosa.</p>
+            </div>
+            <div class="item-price">$26.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tacos de Lomo (x2)</span>
+              </div>
+              <p class="item-desc">Lomo fino sellado a las brasas, costra de queso fundido, pico de gallo tradicional y puntos de guacamole sedoso.</p>
+            </div>
+            <div class="item-price">$30.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tacos Baja California (x2)</span>
+              </div>
+              <p class="item-desc">Langostinos furai al panko dorado, ensaladilla coleslaw fresca, queso rayado y mayonesa al chipotle estilo Sinaloa.</p>
+            </div>
+            <div class="item-price">$32.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Tako Bao</span>
+              </div>
+              <p class="item-desc">Pulpo grillado al carbón dentro de un suave pan bao al vapor, criolla tropical con dados de mango, tomates cherry y glaseado tare-anticuchero.</p>
+            </div>
+            <div class="item-price">$29.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">PorkBelly Sando</span>
+              </div>
+              <p class="item-desc">Pan artesanal francés crujiente con pork belly de corte grueso crocante, mayonesa al chipotle y ensalada criolla acevichada.</p>
+            </div>
+            <div class="item-price">$32.000</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. POSTRES -->
+      <section class="menu-category-section" id="postres">
+        <div class="category-banner reveal-fade-up">
+          <div>
+            <span class="section-pretitle no-after">El Broche de Oro</span>
+            <h2 class="category-title">🍮 Postres Artesanales</h2>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Elaborados diariamente por nuestra pastelería</p>
+        </div>
+
+        <div class="menu-items-list">
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Flan de Elote</span>
+              </div>
+              <p class="item-desc">Textura suave y delicada de maíz dulce tierno, espejo de arequipe artesanal y crumble crujiente de maíz tostado.</p>
+            </div>
+            <div class="item-price">$22.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Cinco Leches</span>
+                <span class="item-star">⭐</span>
+              </div>
+              <p class="item-desc">Bizcochuelo sumamente húmedo bañado en infusión de cinco leches, compota de frutos rojos silvestres y merengue suizo dorado al soplete.</p>
+            </div>
+            <div class="item-price">$29.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Pastel de Chocolate y Mole</span>
+              </div>
+              <p class="item-desc">Tarta tibia de chocolate amargo 70% enriquecida con notas sutiles de mole oaxaqueño, servida con helado artesanal de vainilla.</p>
+            </div>
+            <div class="item-price">$26.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Mousse de Maracuyá y Chocolate</span>
+              </div>
+              <p class="item-desc">Espuma aérea de maracuyá sobre una base densa de brownie húmedo y lluvia de praliné crocante de almendras.</p>
+            </div>
+            <div class="item-price">$26.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Suspiro de Limeña</span>
+              </div>
+              <p class="item-desc">El clásico inmortal del Perú: manjar blanco de leche condensada aromatizado con vainilla y oporto, cubierto de merengue italiano al vino y canela.</p>
+            </div>
+            <div class="item-price">$22.000</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. COCTELERÍA & BEBIDAS -->
+      <section class="menu-category-section" id="cocteles">
+        <div class="category-banner reveal-fade-up">
+          <div>
+            <span class="section-pretitle no-after">Mixología & Cava</span>
+            <h2 class="category-title">🍹 Cócteles de Autor & Bebidas</h2>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Destilados de agave, Pisco Viñas de Oro y botánicos</p>
+        </div>
+
+        <div class="menu-items-list">
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Dos Lugares</span>
+                <span class="item-star">⭐ CÓCTEL DE LA CASA</span>
+              </div>
+              <p class="item-desc">Pisco Viñas de Oro, Tequila Patrón Silver, Aperol macerado en fresas frescas y jugo natural de toronja rosada.</p>
+            </div>
+            <div class="item-price">$48.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Intertropical</span>
+              </div>
+              <p class="item-desc">Tequila Patrón Silver, pulpa de lulo colombiano fresco, rodajas de jalapeño, sal artesanal de cardamomo y limón sutil.</p>
+            </div>
+            <div class="item-price">$46.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Flor Ardiente</span>
+              </div>
+              <p class="item-desc">Pisco Sour Viñas de Oro, infusión concentrada de flor de jamaica, toque ahumado de chile de árbol y limón recién exprimido.</p>
+            </div>
+            <div class="item-price">$44.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Paraíso Andino</span>
+              </div>
+              <p class="item-desc">Pisco Viñas de Oro, jugo de piña asada, semillas de cardamomo machacadas, Ginger Ale, limón y labiado de tajín picante.</p>
+            </div>
+            <div class="item-price">$44.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Mula Lunera</span>
+              </div>
+              <p class="item-desc">Vodka Grey Goose, licor de flor de saúco St-Germain, almíbar casero de flores comestibles, zumo de limón y refrescante ginger beer.</p>
+            </div>
+            <div class="item-price">$44.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-2">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Agua Panna / San Pellegrino (505ml)</span>
+              </div>
+              <p class="item-desc">Agua mineral premium con o sin gas de manantiales italianos seleccionados.</p>
+            </div>
+            <div class="item-price">$18.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Refrescos & Gaseosas Tradicionales</span>
+              </div>
+              <p class="item-desc">Coca-Cola original o sin azúcar, Soda Bretaña o Agua Manantial mineral.</p>
+            </div>
+            <div class="item-price">$10.000</div>
+          </div>
+
+          <div class="menu-list-item reveal-fade-up delay-1">
+            <div class="item-left">
+              <div class="item-name-row">
+                <span class="item-name">Limonada Natural o Cerezada</span>
+              </div>
+              <p class="item-desc">Preparada al momento con limones de la huerta y hielo frappé.</p>
+            </div>
+            <div class="item-price">$9.000</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ALLERGY & SOURCING NOTE -->
+      <div class="reveal-fade-up" style="background: rgba(184,93,64,0.08); border-left: 3px solid var(--terracotta); padding: 24px; border-radius: 0 8px 8px 0; margin-top: 40px;">
+        <h4 style="color: var(--terracotta); margin-bottom: 6px;">Nota sobre Alergias & Preferencias Dietarias</h4>
+        <p style="font-size: 0.9rem; color: var(--text-body); line-height: 1.6;">
+          Nuestros platos se elaboran con ingredientes frescos y salsas artesanales preparadas desde cero. Si tienes alergia a mariscos, frutos secos, gluten o lácteos, por favor avísale a tu anfitrión al momento de ordenar o indícalo en el formulario de reserva.
+        </p>
+      </div>
+
+      <!-- CTA IN MENU -->
+      <div style="text-align: center; margin-top: 60px;" class="reveal-fade-up">
+        <a href="/reservas.html" class="btn btn-primary btn-lg">Reservar Mesa para Probar Nuestra Carta</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/573180574078?text=Hola!%20Quiero%20hacer%20una%20reserva%20en%20Dos%20Lugares" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chatear por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.41a8.218 8.218 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.08-1.1l-.29-.17-3.03.79.81-2.95-.19-.31a8.247 8.247 0 0 1-1.26-4.49c0-4.54 3.7-8.25 8.24-8.25zm4.52 11.66c-.19.53-1.1 1.04-1.52 1.07-.39.03-.89.04-2.56-.65-2.14-.88-3.52-3.04-3.63-3.18-.11-.14-.87-1.15-.87-2.2 0-1.04.55-1.55.74-1.76.19-.21.42-.26.56-.26.14 0 .28 0 .4.01.13.01.3.05.47.45.19.43.64 1.57.7 1.69.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.31-.36.42-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.92.82 1.69 1.07 1.93 1.19.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.6-.13 1.13z"/></svg>
+    <span>Reservar Mesa</span>
+  </a>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name" style="font-size: 1.8rem; display: block; margin-bottom: 8px;">Dos <span>Lugares</span></span>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px; color: var(--text-light-muted);">
+            Restaurante de cocina fusión peruana y mexicana en Chapinero, Bogotá. Pasión por los ingredientes auténticos, los fuegos y el buen servicio.
+          </p>
+          <p style="font-size: 0.85rem; color: var(--gold-light);">
+            ⭐ 4.8 en Google · 137+ Reseñas Verificadas
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/historia.html">Nuestra Historia</a></li>
+            <li><a href="/menu.html">Carta & Menú</a></li>
+            <li><a href="/galeria.html">Galería Visual</a></li>
+            <li><a href="/resenas.html">Reseñas de Clientes</a></li>
+            <li><a href="/contacto.html">Contacto & Ubicación</a></li>
+            <li><a href="/reservas.html">Reservas Online</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Horario</h4>
+          <ul class="footer-links" style="font-size: 0.86rem;">
+            <li><strong>Mar – Mié:</strong> 12:00 – 22:00</li>
+            <li><strong>Jue – Sáb:</strong> 12:00 – 23:00</li>
+            <li><strong>Domingo:</strong> 12:00 – 17:00</li>
+            <li><strong>Lunes:</strong> 12:00 – 22:00</li>
+            <li style="margin-top: 8px; color: var(--terracotta-light);">🎵 Música en vivo fines de semana</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Ubicación & Contacto</h4>
+          <p style="font-size: 0.88rem; line-height: 1.6; margin-bottom: 12px;">
+            Cl. 66 #4A-19, Chapinero<br />Bogotá, Colombia
+          </p>
+          <p style="font-size: 0.88rem; margin-bottom: 16px;">
+            <strong>Tel / WhatsApp:</strong><br />
+            <a href="tel:+573180574078" style="color: var(--warm-cream);">+57 318 057 4078</a>
+          </p>
+          <a href="/reservas.html" class="btn btn-primary btn-sm">Reservar Ahora</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Dos Lugares Restaurante. Todos los derechos reservados. Chapinero, Bogotá.</p>
+        <p>Cocina Peruana &bull; Cocina Mexicana &bull; Coctelería de Autor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

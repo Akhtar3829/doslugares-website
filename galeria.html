@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería Visual & Experiencias — Dos Lugares Bogotá</title>
+  <meta name="description" content="Recorrido visual por Dos Lugares en Chapinero, Bogotá. Fotografías de nuestros salones, barra de cócteles, ceviches, lomos saltados y noches con música en vivo." />
+  <link rel="canonical" href="https://doslugares-website.netlify.app/galeria" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <div class="grain-overlay"></div>
+
+  <!-- NAVIGATION -->
+  <header class="main-header" id="mainHeader">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo" aria-label="Dos Lugares Inicio">
+        <span class="brand-name">Dos <span>Lugares</span></span>
+        <span class="brand-tagline">Perú · México · Bogotá</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Inicio</a></li>
+          <li><a href="/historia.html" class="nav-link">Historia</a></li>
+          <li><a href="/menu.html" class="nav-link">Menú</a></li>
+          <li><a href="/galeria.html" class="nav-link active">Galería</a></li>
+          <li><a href="/resenas.html" class="nav-link">Reseñas</a></li>
+          <li><a href="/contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="/reservas.html" class="btn btn-primary btn-sm">Reservar Mesa</a>
+        </div>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="mobile-nav-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-menu">
+      <li><a href="/" class="mobile-nav-link">Inicio</a></li>
+      <li><a href="/historia.html" class="mobile-nav-link">Historia</a></li>
+      <li><a href="/menu.html" class="mobile-nav-link">Menú</a></li>
+      <li><a href="/galeria.html" class="mobile-nav-link active">Galería</a></li>
+      <li><a href="/resenas.html" class="mobile-nav-link">Reseñas</a></li>
+      <li><a href="/contacto.html" class="mobile-nav-link">Contacto</a></li>
+      <li><a href="/reservas.html" class="mobile-nav-link text-terracotta">Reservas</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <p class="mobile-nav-contact">Cl. 66 #4A-19, Chapinero · Bogotá<br/>+57 318 057 4078</p>
+      <a href="https://wa.me/573180574078?text=Hola!%20Quiero%20hacer%20una%20reserva%20en%20Dos%20Lugares" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+        Reservar por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <img src="/assets/images/bar-dos-lugares.jpg" alt="Galería Dos Lugares" class="page-hero-bg" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-fade-up">
+        <nav class="breadcrumbs" aria-label="Miga de pan">
+          <a href="/">Inicio</a>
+          <span>/</span>
+          <span>Galería</span>
+        </nav>
+        <span class="section-pretitle">Atmósfera & Gastronomía</span>
+        <h1 style="color: var(--warm-cream);">Una experiencia <em>visual</em></h1>
+        <p class="section-subtitle" style="color: var(--text-light-body); margin-left: auto; margin-right: auto;">
+          Explora los rincones de nuestro salón, la barra de coctelería y los platos que dan vida al espíritu de Dos Lugares en Chapinero.
+        </p>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="section-padding theme-cream">
+      <div class="container">
+        <!-- FILTER BUTTONS -->
+        <div class="gallery-filters reveal-fade-up">
+          <button class="filter-btn gallery-filter-btn active" data-filter="all">Todos los Momentos</button>
+          <button class="filter-btn gallery-filter-btn" data-filter="espacios">Salón & Bar</button>
+          <button class="filter-btn gallery-filter-btn" data-filter="platos">Platos & Fuegos</button>
+          <button class="filter-btn gallery-filter-btn" data-filter="mar">Pacífico & Ceviches</button>
+          <button class="filter-btn gallery-filter-btn" data-filter="cocteleria">Coctelería</button>
+        </div>
+
+        <!-- GRID -->
+        <div class="gallery-grid">
+          <!-- Card 1 -->
+          <div class="gallery-card wide reveal-fade-up" data-category="espacios">
+            <img src="/assets/images/salon-principal.jpg" alt="Salón Principal Dos Lugares" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Salón Principal & Cenas Íntimas</h4>
+              <span class="gallery-card-category">Espacios &bull; Chapinero</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="gallery-card tall reveal-fade-up delay-1" data-category="cocteleria">
+            <img src="/assets/images/bar-dos-lugares.jpg" alt="Bar Dos Lugares" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Nuestra Barra Artesanal</h4>
+              <span class="gallery-card-category">Coctelería &bull; Destilados</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="gallery-card reveal-fade-up delay-2" data-category="platos">
+            <img src="/assets/images/anticucho-de-lomo.jpg" alt="Anticucho de Lomo al carbón" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Anticucho de Lomo</h4>
+              <span class="gallery-card-category">Platos &bull; Brasas</span>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="gallery-card reveal-fade-up" data-category="mar">
+            <img src="/assets/images/ceviche-peruano.jpg" alt="Ceviche de Bote Clásico" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Ceviche de Pesca Blanca</h4>
+              <span class="gallery-card-category">Pacífico &bull; Leche de Tigre</span>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="gallery-card tall reveal-fade-up delay-1" data-category="espacios">
+            <img src="/assets/images/ambiente-nocturno.jpg" alt="Ambiente Nocturno y Velas" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Ambiente Nocturno</h4>
+              <span class="gallery-card-category">Espacios &bull; Veladas</span>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="gallery-card reveal-fade-up delay-2" data-category="platos">
+            <img src="/assets/images/tacos-pastor.jpg" alt="Tacos al Pastor artesanales" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Tacos al Pastor Tradicionales</h4>
+              <span class="gallery-card-category">Platos &bull; Tradición Mexicana</span>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="gallery-card wide reveal-fade-up" data-category="cocteleria">
+            <img src="/assets/images/nuestro-bar.jpg" alt="Coctelería en el Bar" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">El Arte de la Mixología</h4>
+              <span class="gallery-card-category">Coctelería &bull; Destilados de Agave</span>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="gallery-card reveal-fade-up delay-1" data-category="mar">
+            <img src="/assets/images/tiradito-salmon.jpg" alt="Tiradito kon Pasión" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Tiradito kon Pasión</h4>
+              <span class="gallery-card-category">Pacífico &bull; Maracuyá & Ají</span>
+            </div>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="gallery-card reveal-fade-up delay-2" data-category="platos">
+            <img src="/assets/images/pulpo-parrillado.jpg" alt="Pulpo al Achiote" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Pulpo al Achiote</h4>
+              <span class="gallery-card-category">Platos &bull; Parrilla Marina</span>
+            </div>
+          </div>
+
+          <!-- Card 10 -->
+          <div class="gallery-card tall reveal-fade-up" data-category="espacios">
+            <img src="/assets/images/bienvenidos-entrada.jpg" alt="Entrada del Restaurante" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Bienvenidos a Dos Lugares</h4>
+              <span class="gallery-card-category">Espacios &bull; Chapinero</span>
+            </div>
+          </div>
+
+          <!-- Card 11 -->
+          <div class="gallery-card reveal-fade-up delay-1" data-category="platos">
+            <img src="/assets/images/anticucho-detalle.jpg" alt="Detalle Anticuchero" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Fuego & Carbón Vivo</h4>
+              <span class="gallery-card-category">Platos &bull; Técnica</span>
+            </div>
+          </div>
+
+          <!-- Card 12 -->
+          <div class="gallery-card reveal-fade-up delay-2" data-category="cocteleria">
+            <img src="/assets/images/coctel-artesanal.jpg" alt="Cóctel de la Casa Dos Lugares" loading="lazy" />
+            <div class="gallery-card-overlay">
+              <h4 class="gallery-card-title">Cóctel de Autor</h4>
+              <span class="gallery-card-category">Coctelería &bull; Fusión</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">
+            Haz clic sobre cualquier fotografía para abrir el visor en alta resolución.
+          </p>
+          <a href="/reservas.html" class="btn btn-primary btn-lg">Reservar Mesa en el Restaurante</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Visor de imagen">
+    <button class="lightbox-btn-close" aria-label="Cerrar modal">&times;</button>
+    <button class="lightbox-arrow prev" aria-label="Imagen anterior">&#8249;</button>
+    <div class="lightbox-content-box">
+      <img src="" alt="" class="lightbox-img" />
+      <div class="lightbox-caption"></div>
+    </div>
+    <button class="lightbox-arrow next" aria-label="Imagen siguiente">&#8250;</button>
+  </div>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/573180574078?text=Hola!%20Quiero%20hacer%20una%20reserva%20en%20Dos%20Lugares" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chatear por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.41a8.218 8.218 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.08-1.1l-.29-.17-3.03.79.81-2.95-.19-.31a8.247 8.247 0 0 1-1.26-4.49c0-4.54 3.7-8.25 8.24-8.25zm4.52 11.66c-.19.53-1.1 1.04-1.52 1.07-.39.03-.89.04-2.56-.65-2.14-.88-3.52-3.04-3.63-3.18-.11-.14-.87-1.15-.87-2.2 0-1.04.55-1.55.74-1.76.19-.21.42-.26.56-.26.14 0 .28 0 .4.01.13.01.3.05.47.45.19.43.64 1.57.7 1.69.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.31-.36.42-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.92.82 1.69 1.07 1.93 1.19.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.6-.13 1.13z"/></svg>
+    <span>Reservar Mesa</span>
+  </a>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name" style="font-size: 1.8rem; display: block; margin-bottom: 8px;">Dos <span>Lugares</span></span>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px; color: var(--text-light-muted);">
+            Restaurante de cocina fusión peruana y mexicana en Chapinero, Bogotá. Pasión por los ingredientes auténticos, los fuegos y el buen servicio.
+          </p>
+          <p style="font-size: 0.85rem; color: var(--gold-light);">
+            ⭐ 4.8 en Google · 137+ Reseñas Verificadas
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/historia.html">Nuestra Historia</a></li>
+            <li><a href="/menu.html">Carta & Menú</a></li>
+            <li><a href="/galeria.html">Galería Visual</a></li>
+            <li><a href="/resenas.html">Reseñas de Clientes</a></li>
+            <li><a href="/contacto.html">Contacto & Ubicación</a></li>
+            <li><a href="/reservas.html">Reservas Online</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Horario</h4>
+          <ul class="footer-links" style="font-size: 0.86rem;">
+            <li><strong>Mar – Mié:</strong> 12:00 – 22:00</li>
+            <li><strong>Jue – Sáb:</strong> 12:00 – 23:00</li>
+            <li><strong>Domingo:</strong> 12:00 – 17:00</li>
+            <li><strong>Lunes:</strong> 12:00 – 22:00</li>
+            <li style="margin-top: 8px; color: var(--terracotta-light);">🎵 Música en vivo fines de semana</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Ubicación & Contacto</h4>
+          <p style="font-size: 0.88rem; line-height: 1.6; margin-bottom: 12px;">
+            Cl. 66 #4A-19, Chapinero<br />Bogotá, Colombia
+          </p>
+          <p style="font-size: 0.88rem; margin-bottom: 16px;">
+            <strong>Tel / WhatsApp:</strong><br />
+            <a href="tel:+573180574078" style="color: var(--warm-cream);">+57 318 057 4078</a>
+          </p>
+          <a href="/reservas.html" class="btn btn-primary btn-sm">Reservar Ahora</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Dos Lugares Restaurante. Todos los derechos reservados. Chapinero, Bogotá.</p>
+        <p>Cocina Peruana &bull; Cocina Mexicana &bull; Coctelería de Autor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

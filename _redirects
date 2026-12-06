@@ -1,0 +1,8 @@
+# Netlify redirects for clean URLs
+/home              /                 200
+/historia          /historia.html    200
+/galeria           /galeria.html     200
+/menu              /menu.html        200
+/resenas           /resenas.html     200
+/contacto          /contacto.html    200
+/reservas          /reservas.html    200
